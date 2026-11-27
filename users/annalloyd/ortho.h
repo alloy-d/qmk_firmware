@@ -1,3 +1,5 @@
+#pragma once
+
 #ifdef ORTHO_4X12
 #define LAYOUT_ortho( \
     kx0, kx1, kx2, kx3, kx4, kx5, kx6, kx7, kx8, kx9, kxa, kxb, \
